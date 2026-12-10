@@ -1,0 +1,172 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129464308203745280"
+      ]
+    },
+    "author_id": "1943288759778447360",
+    "conversation_id": "2129464317682856296",
+    "created_at": "2026-12-06T06:33:51.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T07:33:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129464317682856296"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/KfxEJRntaS",
+          "end": 40,
+          "expanded_url": "https://x.com/lu_tou20445/status/2129464317682856296/photo/1",
+          "media_key": "3_2129464308203745280",
+          "start": 17,
+          "url": "https://t.co/KfxEJRntaS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129464317682856296",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129464308203745280"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "社会没有参天路，我叫王哥你记住😎 https://t.co/KfxEJRntaS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1694,
+        "media_key": "3_2129464308203745280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1ggYRbcAASt1_.jpg",
+        "width": 1256
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129464308203745280"
+          ]
+        },
+        "author_id": "1943288759778447360",
+        "conversation_id": "2129464317682856296",
+        "created_at": "2026-12-06T06:33:51.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:33:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129464317682856296"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KfxEJRntaS",
+              "end": 40,
+              "expanded_url": "https://x.com/lu_tou20445/status/2129464317682856296/photo/1",
+              "media_key": "3_2129464308203745280",
+              "start": 17,
+              "url": "https://t.co/KfxEJRntaS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129464317682856296",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129464308203745280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "社会没有参天路，我叫王哥你记住😎 https://t.co/KfxEJRntaS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-10T12:38:58.000Z",
+        "description": "过程就是奖励，我们原本就毫无交集",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lu_tou20445",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lu_tou20445",
+                "start": 0,
+                "url": "https://t.co/t81IlnUq4q"
+              }
+            ]
+          }
+        },
+        "id": "1943288759778447360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129464317682856296",
+        "name": "绿老头",
+        "pinned_tweet_id": "1948936180365406547",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1943288759778447360/1772110385",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1949810958643122176/m8TkZFL2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1859,
+          "following_count": 60,
+          "like_count": 21352,
+          "listed_count": 6,
+          "media_count": 299,
+          "tweet_count": 6582
+        },
+        "url": "https://t.co/t81IlnUq4q",
+        "username": "lu_tou20445",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

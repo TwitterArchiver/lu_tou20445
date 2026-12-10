@@ -1,0 +1,426 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1943288759778447360",
+    "conversation_id": "2128703951914811513",
+    "created_at": "2026-12-04T08:20:47.000Z",
+    "display_text_range": [
+      13,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T09:20:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128766450643120373"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1951667419904434177",
+          "start": 0,
+          "username": "sangshen111"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128766450643120373",
+    "in_reply_to_user_id": "1951667419904434177",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128703951914811513",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sangshen111 代码冲突了，认为你手是玩具，咬两口发现味道是家里人触发舔毛机制"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 52271,
+        "height": 1280,
+        "media_key": "13_2128703554357760001",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128703554357760001/img/3GPDJRPiMWzM4R81.jpg",
+        "public_metrics": {
+          "view_count": 218
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128703554357760001/vid/avc1/320x568/8jCyFlHrrvPNckgD.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128703554357760001/vid/avc1/480x852/2tcVNlYiinaBE3eQ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128703554357760001/vid/avc1/720x1280/5ngk7vfcmgq3Lxjm.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128703554357760001/pl/kmcx2hhgBDloJQzw.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 47660,
+        "height": 1280,
+        "media_key": "13_2128703554408124416",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128703554408124416/img/t2ItfHYc-QkpS_p_.jpg",
+        "public_metrics": {
+          "view_count": 12
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128703554408124416/vid/avc1/320x568/aPutVdLehiSFwDKw.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128703554408124416/vid/avc1/480x852/3SHoKOjehyPraBYr.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128703554408124416/vid/avc1/720x1280/_wOJKt4ElqlSPesD.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128703554408124416/pl/XMhw1DkE6652NM9N.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 36403,
+        "height": 1280,
+        "media_key": "13_2128703554550702080",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128703554550702080/img/DXGGbgKou_gPIbUa.jpg",
+        "public_metrics": {
+          "view_count": 12
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128703554550702080/vid/avc1/320x568/hbb64ATYGGZo-mFZ.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128703554550702080/vid/avc1/480x852/eK2TtHFmMVz4clSs.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128703554550702080/vid/avc1/720x1280/MxMB6tXyla9m58UL.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128703554550702080/pl/jGYrGu-bmAJCYt3B.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 31803,
+        "height": 1280,
+        "media_key": "13_2128703554408095744",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128703554408095744/img/P-Tk6kg07jt3Nn_x.jpg",
+        "public_metrics": {
+          "view_count": 26
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128703554408095744/vid/avc1/320x568/cp56HUarxA4-0uSg.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128703554408095744/vid/avc1/480x852/L9lfnX0aA6yPn_2K.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128703554408095744/vid/avc1/720x1280/cRSaCeCdQGSEauzZ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128703554408095744/pl/NXNm_FDZQ04kA3jJ.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1943288759778447360",
+        "conversation_id": "2128703951914811513",
+        "created_at": "2026-12-04T08:20:47.000Z",
+        "display_text_range": [
+          13,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T09:20:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128766450643120373"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1951667419904434177",
+              "start": 0,
+              "username": "sangshen111"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128766450643120373",
+        "in_reply_to_user_id": "1951667419904434177",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128703951914811513",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sangshen111 代码冲突了，认为你手是玩具，咬两口发现味道是家里人触发舔毛机制"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128703554357760001",
+            "13_2128703554408124416",
+            "13_2128703554550702080",
+            "13_2128703554408095744"
+          ]
+        },
+        "author_id": "1951667419904434177",
+        "conversation_id": "2128703951914811513",
+        "created_at": "2026-12-04T04:12:26.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T05:12:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128703951914811513"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/n9cZ1bLmQh",
+              "end": 35,
+              "expanded_url": "https://x.com/sangshen111/status/2128703951914811513/video/1",
+              "media_key": "13_2128703554357760001",
+              "start": 12,
+              "url": "https://t.co/n9cZ1bLmQh"
+            },
+            {
+              "display_url": "pic.x.com/n9cZ1bLmQh",
+              "end": 35,
+              "expanded_url": "https://x.com/sangshen111/status/2128703951914811513/video/2",
+              "media_key": "13_2128703554408124416",
+              "start": 12,
+              "url": "https://t.co/n9cZ1bLmQh"
+            },
+            {
+              "display_url": "pic.x.com/n9cZ1bLmQh",
+              "end": 35,
+              "expanded_url": "https://x.com/sangshen111/status/2128703951914811513/video/3",
+              "media_key": "13_2128703554550702080",
+              "start": 12,
+              "url": "https://t.co/n9cZ1bLmQh"
+            },
+            {
+              "display_url": "pic.x.com/n9cZ1bLmQh",
+              "end": 35,
+              "expanded_url": "https://x.com/sangshen111/status/2128703951914811513/video/4",
+              "media_key": "13_2128703554408095744",
+              "start": 12,
+              "url": "https://t.co/n9cZ1bLmQh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128703951914811513",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2128703554357760001"
+          },
+          {
+            "media_key": "13_2128703554408124416"
+          },
+          {
+            "media_key": "13_2128703554550702080"
+          },
+          {
+            "media_key": "13_2128703554408095744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1012,
+          "like_count": 37,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "为撒子一直舔我的手今天 https://t.co/n9cZ1bLmQh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-10T12:38:58.000Z",
+        "description": "过程就是奖励，我们原本就毫无交集",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lu_tou20445",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lu_tou20445",
+                "start": 0,
+                "url": "https://t.co/t81IlnUq4q"
+              }
+            ]
+          }
+        },
+        "id": "1943288759778447360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128766450643120373",
+        "name": "绿老头",
+        "pinned_tweet_id": "1948936180365406547",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1943288759778447360/1772110385",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1949810958643122176/m8TkZFL2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1860,
+          "following_count": 60,
+          "like_count": 21358,
+          "listed_count": 6,
+          "media_count": 298,
+          "tweet_count": 6581
+        },
+        "url": "https://t.co/t81IlnUq4q",
+        "username": "lu_tou20445",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-02T15:32:35.000Z",
+        "description": "不懂就学 做错了就改\n@Lizhi0306",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 11,
+                "username": "Lizhi0306"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sangshen111",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sangshen111",
+                "start": 0,
+                "url": "https://t.co/YWSl44uvz3"
+              }
+            ]
+          }
+        },
+        "id": "1951667419904434177",
+        "is_identity_verified": false,
+        "location": "漂泊止于爱人的相遇。",
+        "most_recent_tweet_id": "2128708683316318544",
+        "name": "桑葚",
+        "pinned_tweet_id": "2100861241095045494",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1951667419904434177/1755974912",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018401674541535232/p6axfE2k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10125,
+          "following_count": 185,
+          "like_count": 11590,
+          "listed_count": 19,
+          "media_count": 1765,
+          "tweet_count": 11951
+        },
+        "url": "https://t.co/YWSl44uvz3",
+        "username": "sangshen111",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

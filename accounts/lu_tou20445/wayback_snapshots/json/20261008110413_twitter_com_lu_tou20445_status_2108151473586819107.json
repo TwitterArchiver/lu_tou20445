@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1943288759778447360",
+    "conversation_id": "2107789357692461549",
+    "created_at": "2026-10-08T11:04:13.000Z",
+    "display_text_range": [
+      13,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T12:04:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108151473586819107"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1951667419904434177",
+          "start": 0,
+          "username": "sangshen111"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108151473586819107",
+    "in_reply_to_user_id": "1951667419904434177",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107789357692461549",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sangshen111 有两张感觉好像阿比啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2107789299005759488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUBfMyyboAAxxQC.jpg",
+        "width": 3000
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2107789299018338304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUBfMy1bkAAVbd-.jpg",
+        "width": 3000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2107789299018268672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUBfMy1agAAVio9.jpg",
+        "width": 4000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1943288759778447360",
+        "conversation_id": "2107789357692461549",
+        "created_at": "2026-10-08T11:04:13.000Z",
+        "display_text_range": [
+          13,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T12:04:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108151473586819107"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1951667419904434177",
+              "start": 0,
+              "username": "sangshen111"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108151473586819107",
+        "in_reply_to_user_id": "1951667419904434177",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107789357692461549",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sangshen111 有两张感觉好像阿比啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107789299005759488",
+            "3_2107789299018338304",
+            "3_2107789299018268672"
+          ]
+        },
+        "author_id": "1951667419904434177",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2107789357692461549",
+        "created_at": "2026-10-07T11:05:18.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T12:05:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107789357692461549"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZCsJToI8ss",
+              "end": 29,
+              "expanded_url": "https://x.com/sangshen111/status/2107789357692461549/photo/1",
+              "media_key": "3_2107789299005759488",
+              "start": 6,
+              "url": "https://t.co/ZCsJToI8ss"
+            },
+            {
+              "display_url": "pic.x.com/ZCsJToI8ss",
+              "end": 29,
+              "expanded_url": "https://x.com/sangshen111/status/2107789357692461549/photo/1",
+              "media_key": "3_2107789299018338304",
+              "start": 6,
+              "url": "https://t.co/ZCsJToI8ss"
+            },
+            {
+              "display_url": "pic.x.com/ZCsJToI8ss",
+              "end": 29,
+              "expanded_url": "https://x.com/sangshen111/status/2107789357692461549/photo/1",
+              "media_key": "3_2107789299018268672",
+              "start": 6,
+              "url": "https://t.co/ZCsJToI8ss"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107789357692461549",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107789299005759488"
+          },
+          {
+            "media_key": "3_2107789299018338304"
+          },
+          {
+            "media_key": "3_2107789299018268672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3682,
+          "like_count": 97,
+          "quote_count": 0,
+          "reply_count": 52,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "窗外的天气 https://t.co/ZCsJToI8ss"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-10T12:38:58.000Z",
+        "description": "过程就是奖励，我们原本就毫无交集",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lu_tou20445",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lu_tou20445",
+                "start": 0,
+                "url": "https://t.co/t81IlnUq4q"
+              }
+            ]
+          }
+        },
+        "id": "1943288759778447360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108151473586819107",
+        "name": "绿老头",
+        "pinned_tweet_id": "1948936180365406547",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1943288759778447360/1772110385",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1949810958643122176/m8TkZFL2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1890,
+          "following_count": 59,
+          "like_count": 21426,
+          "listed_count": 5,
+          "media_count": 295,
+          "tweet_count": 6533
+        },
+        "url": "https://t.co/t81IlnUq4q",
+        "username": "lu_tou20445",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-02T15:32:35.000Z",
+        "description": "不期待就不会失望\n@yingtao0306",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 9,
+                "username": "yingtao0306"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/sangshen111",
+                "end": 23,
+                "expanded_url": "https://ngl.link/sangshen111",
+                "start": 0,
+                "url": "https://t.co/YWSl44uvz3"
+              }
+            ]
+          }
+        },
+        "id": "1951667419904434177",
+        "is_identity_verified": false,
+        "location": "特别厌蠢。",
+        "most_recent_tweet_id": "2108149764626042977",
+        "name": "桑葚",
+        "pinned_tweet_id": "2100861241095045494",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1951667419904434177/1755974912",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018401674541535232/p6axfE2k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9263,
+          "following_count": 170,
+          "like_count": 10159,
+          "listed_count": 20,
+          "media_count": 1421,
+          "tweet_count": 9762
+        },
+        "url": "https://t.co/YWSl44uvz3",
+        "username": "sangshen111",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
